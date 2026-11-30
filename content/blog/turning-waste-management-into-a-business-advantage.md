@@ -26,6 +26,8 @@ Based on what you find, you can start separating waste at the source. Putting ou
 
 In today's market, being serious about sustainability isn't just a nice idea; it's a real business advantage. Customers and clients are increasingly drawn to companies that show genuine environmental responsibility. A well-known recycling program or a commitment to sending less waste to landfills can become a strong way to stand out, improving your reputation and bringing in new customers.
 
+That same focus on responsible resource use also depends on the people making daily decisions about what gets reused, repaired or discarded, including [leaders in industrial recycling](https://padnos.com/you-dont-need-a-desk-to-be-a-leader/about-us/). Their choices can shape practical habits across a workplace, from separating valuable materials correctly to questioning whether a disposal cost could become a business opportunity.
+
 This positive effect also works internally. Employees are often more engaged and motivated when they work for a company that shares their personal values. By [optimising industrial waste management](https://www.epa.gov/smm/guide-industrial-waste-management), businesses can do more than just save money; they can build a stronger company culture and a more attractive brand. Seeing waste not as a problem but as a resource to manage is the first step toward a circular economy model that benefits both the business and the environment.
 
 ## Choosing the Right Waste Partner
