@@ -45,6 +45,8 @@ t, and exposed electrical cords can cause serious workplace accidents, including
 
 Routine inspections should be accompanied by comprehensive electrical safety audits to ensure that any potential hazards are identified. Businesses should also implement energy shut-off protocols and have easily accessible fire extinguishers so that employees can respond swiftly to any electrical emergency.
 
+For workplaces supplied through overhead medium-voltage distribution networks, safety considerations should also extend to the protective equipment serving distribution transformers. A [cutter fuse](https://www.hogngroup.com/what-is-a-fuse-cutout-structure-working-principle-and-industry-applications/) helps protect transformers and overhead lines by interrupting excessive current when an electrical fault occurs. Its drop-open mechanism provides a visible indication that the fuse has operated, allowing qualified electrical personnel to identify equipment requiring attention. Including these devices in appropriate distribution-system inspections helps ensure that protective components remain in good working condition.
+
 ## 4. Workplace Accidents and Legal Preparedness
 
 Despite their best efforts, accidents can still happen. Some instances may result in severe injuries or fatalities. In such cases, having a knowledgeable
