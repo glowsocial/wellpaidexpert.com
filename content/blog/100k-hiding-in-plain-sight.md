@@ -102,6 +102,10 @@ a chef should publish a cookbook.
 Of course
 you should put some effort into marketing and selling your digital product.
 
+And if that doesn't quite help, think of it like this instead. If [business brokers](https://www.bridgepointbb.com/) were to evaluate your business, they wouldn’t see a loss of profit by publishing a cookbook.
+
+Instead, they would see a more diverse product line, meaning more value, better longevity, and a higher chance for profit.
+
 ## If you don’t have a digital product on your digital shelf,
 ## that’s even better
 ## .
